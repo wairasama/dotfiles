@@ -1,0 +1,15 @@
+# Repository documentation
+README.md
+LICENSE
+
+# Maintenance scripts
+scripts
+scripts/**
+
+# Personal notes
+Notes
+Notes/**
+
+# Defer SSH configuration until reviewed
+.ssh
+.ssh/**

@@ -3,3 +3,27 @@ dot_config/zsh/dot_zcompdump
 
 # Shell history
 dot_config/zsh/private_dot_zsh_history
+
+# Shell-generated files
+**/.zcompdump*
+**/.zsh_history
+**/.bash_history
+
+# Editor backups
+*.bak
+*.swp
+*.swo
+*~
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+*.ovpn
+
+# SSH private keys
+**/id_ed25519
+**/id_rsa
+**/private_id_ed25519
+**/private_id_rsa

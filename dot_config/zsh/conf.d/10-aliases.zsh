@@ -44,3 +44,9 @@ alias gl='git log --oneline --graph --decorate'
 
 alias reload='exec zsh'
 alias c='clear'
+
+# =====================================================
+# Workstation Diagnostics
+# =====================================================
+
+alias doctor='bash "$HOME/.local/share/chezmoi/scripts/doctor.sh"'

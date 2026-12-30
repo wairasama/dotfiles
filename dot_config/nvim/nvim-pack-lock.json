@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "catppuccin": {
+      "rev": "0fc09c2756ba025daca0ade5134665cadd78c5c9",
+      "src": "https://github.com/catppuccin/nvim"
+    }
+  }
+}

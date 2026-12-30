@@ -1,21 +1,42 @@
-export EDITOR=nvim
-export VISUAL=nvim
-export BROWSER=zen-browser
+# =====================================================
+# XDG Directories
+# =====================================================
 
+export XDG_CONFIG_HOME="${XDG_CONFIG_HOME:-$HOME/.config}"
+export XDG_CACHE_HOME="${XDG_CACHE_HOME:-$HOME/.cache}"
+export XDG_DATA_HOME="${XDG_DATA_HOME:-$HOME/.local/share}"
+export XDG_STATE_HOME="${XDG_STATE_HOME:-$HOME/.local/state}"
 
-# NEOVIM
+# =====================================================
+# Editor
+# =====================================================
 
-export PATH="$PATH:/opt/nvim-linux-x86_64/bin"
+if command -v nvim >/dev/null 2>&1; then
+    export EDITOR=nvim
+    export VISUAL=nvim
+fi
 
-# HISTORY
+# =====================================================
+# Local Executables
+# =====================================================
 
-export HISTFILE="$ZDOTDIR/.zsh_history"
-export HISTSIZE=5000
-export SAVEHIST=5000
+typeset -U path PATH
+path=("$HOME/.local/bin" $path)
 
-#SHARE HISTORY ACCROSS TERMINAL TABS 
+# =====================================================
+# History
+# =====================================================
+
+mkdir -p "$XDG_STATE_HOME/zsh" "$XDG_CACHE_HOME/zsh"
+
+HISTFILE="$XDG_STATE_HOME/zsh/history"
+HISTSIZE=20000
+SAVEHIST=10000
+
 setopt SHARE_HISTORY
-setopt hist_ignore_all_dups
-setopt hist_save_no_dups
-setopt hist_ignore_dups
-setopt hist_find_no_dus
+setopt HIST_IGNORE_ALL_DUPS
+setopt HIST_SAVE_NO_DUPS
+setopt HIST_FIND_NO_DUPS
+setopt HIST_IGNORE_SPACE
+setopt HIST_REDUCE_BLANKS
+setopt HIST_EXPIRE_DUPS_FIRST

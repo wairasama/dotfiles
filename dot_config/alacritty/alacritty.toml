@@ -1,0 +1,21 @@
+# =====================================================
+# Alacritty — Main Configuration
+# =====================================================
+
+[general]
+live_config_reload = true
+
+import = [
+    "themes/catppuccin-mocha.toml",
+    "appearance.toml",
+    "fonts.toml",
+    "keyboard.toml",
+]
+
+# =====================================================
+# Scrolling
+# =====================================================
+
+[scrolling]
+history = 20000
+multiplier = 3

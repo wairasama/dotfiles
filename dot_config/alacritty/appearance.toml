@@ -1,0 +1,37 @@
+# =====================================================
+# Window
+# =====================================================
+
+[window]
+opacity = 0.92
+blur = true
+decorations = "Full"
+dynamic_padding = true
+startup_mode = "Windowed"
+
+[window.padding]
+x = 16
+y = 14
+
+[window.dimensions]
+columns = 110
+lines = 30
+
+# =====================================================
+# Cursor
+# =====================================================
+
+[cursor]
+blink_interval = 600
+unfocused_hollow = true
+
+[cursor.style]
+shape = "Block"
+blinking = "On"
+
+# =====================================================
+# Mouse
+# =====================================================
+
+[mouse]
+hide_when_typing = true

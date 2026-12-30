@@ -1,0 +1,11 @@
+# =====================================================
+# Keyboard Shortcuts
+# =====================================================
+
+[keyboard]
+bindings = [
+    { key = "C", mods = "Control|Shift", action = "Copy" },
+    { key = "V", mods = "Control|Shift", action = "Paste" },
+    { key = "N", mods = "Control|Shift", action = "CreateNewWindow" },
+    { key = "Return", mods = "Alt", action = "ToggleFullscreen" },
+]
